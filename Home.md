@@ -1,9 +1,9 @@
 # **Wiki Patrones y Tendencias Agrícolas**
 ![image](https://github.com/Marianod2003/Proyectogrupo21/assets/89482823/dc23e2f0-a3ef-436a-ba08-a22257b02e8c)
-# Sobre Nosotros:
+##  Sobre Nosotros:
 Somos un grupo de estudiantes de la Tecnicatura en Ciencias de Datos e inteligencia Artificial Que realizamos un proyecto para la Materia Practica Profesionalizante, el cual se basa en el estudio de un Data Set llamado Estimaciones agrícolas utilizando todas las tecnologías aprendidas en las materias de la tecnicatura.
 
-## Nuestro equipo se conforma de la siguiente manera:
+###  Nuestro equipo se conforma de la siguiente manera:
 
 | Nombre                  | Ezequiel Cortes Pedernera         |
 | ----------------------- | --------------------------------- |
