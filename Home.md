@@ -28,7 +28,7 @@ Somos un grupo de estudiantes de la Tecnicatura en Ciencias de Datos e inteligen
 | Rol                     | Documentación                     |
 | Categoría Profesional   | Estudiante                        |
 | Responsabilidad         | Documentación                     |
-| Información de contacto | beverly.jlgc@gmail.com        |
+| Información de contacto | beverly.jlgc@gmail.com            |
 
 ------------
 
