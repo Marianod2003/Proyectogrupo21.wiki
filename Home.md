@@ -1,5 +1,5 @@
 # **Wiki Patrones y Tendencias Agrícolas**
-![image](https://github.com/Marianod2003/Proyectogrupo21/assets/89482823/dc23e2f0-a3ef-436a-ba08-a22257b02e8c)
+![image](https://github.com/Marianod2003/Proyectogrupo21/assets/89482823/58999f2b-6ae6-4bba-8c2a-e22c712e9012)
 ##  Sobre Nosotros:
 Somos un grupo de estudiantes de la Tecnicatura en Ciencias de Datos e inteligencia Artificial Que realizamos un proyecto para la Materia Practica Profesionalizante, el cual se basa en el estudio de un Data Set llamado Estimaciones agrícolas utilizando todas las tecnologías aprendidas en las materias de la tecnicatura.
 
